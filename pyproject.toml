@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lookalikeseeker"
+version = "1.0.0"
+description = "Brand-impersonation similarity scorer and brand-watch variant generator (homoglyph skeletons, edit distance, affix and domain tricks)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "CyberBoy50" }]
+keywords = ["brand-protection", "impersonation", "homoglyph", "phishing", "security"]
+dependencies = []
+
+[project.scripts]
+lookalikeseeker = "lookalikeseeker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["lookalikeseeker*"]

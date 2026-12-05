@@ -1,0 +1,11 @@
+# Synthetic candidates for the fictional brand "fleetzone".
+# Run: python3 -m lookalikeseeker check --brand fleetzone --file examples/candidates.txt
+fleetzone_official
+f1eetzone
+fleet-zone
+fleetzone.com.evil.example
+fl33tzone
+fleetzzone
+fleetzone.net
+support-fleetzone
+bluesky
