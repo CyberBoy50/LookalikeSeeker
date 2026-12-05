@@ -17,6 +17,58 @@ Built for brand protection work: give it a client's real name, handle or domain,
 
 LookalikeSeeker is an independent upgrade inspired by the public concept of **[RGCAMER/lookalike-guard](https://github.com/RGCAMER/lookalike-guard)** (MIT License), a brand-impersonation handle/domain scorer. LookalikeSeeker keeps the skeleton-scoring idea, rewrites it from scratch in dependency-free Python, and adds numbered rules with evidence, punycode decoding, affix/domain trick detection, a scored variant generator and CI-friendly exit codes. **No upstream code is copied** — every rule, table and report line here is original.
 
+## Quick start (step by step)
+
+You need: Python 3.10 or newer. Nothing else — no `pip install`, no API key, fully offline.
+
+**Step 1 — Download the tool**
+
+```bash
+git clone https://github.com/CyberBoy50/LookalikeSeeker.git
+cd LookalikeSeeker
+```
+
+**Step 2 — Check it runs**
+
+```bash
+python3 -m lookalikeseeker --version
+```
+
+You should see:
+
+```
+LookalikeSeeker 1.0.0
+```
+
+**Step 3 — Run the included example**
+
+```bash
+python3 -m lookalikeseeker check --brand fleetzone --file examples/candidates.txt
+```
+
+You should see (first lines):
+
+```
+LookalikeSeeker — Brand Impersonation Similarity Report
+
+Brand:           fleetzone
+Candidates:      9
+
+Summary
+  CRITICAL  5
+  HIGH      3
+  MEDIUM    0
+  LOW       1
+```
+
+**Step 4 — Check lookalikes of your own brand**
+
+```bash
+python3 -m lookalikeseeker check --brand yourbrand yourbrand_official y0urbrand
+```
+
+Full command list: see [Usage](#usage) below. All rules: `python3 -m lookalikeseeker rules`.
+
 ## Install
 
 LookalikeSeeker needs only Python 3.10 or newer:
